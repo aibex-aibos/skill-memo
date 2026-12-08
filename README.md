@@ -1,6 +1,6 @@
 # skill-memo
 
-Paket von AIbex AIBOS mit dem Skill `memo` (Memo-Stil für Projekte in AIBOS-Vaults), Version 6.1.0.
+Paket von AIbex AIBOS mit dem Skill `memo` (Memo-Stil für Projekte in AIBOS-Vaults), Version 6.1.1.
 
 ```bash
 aibos --fetch skill-memo
